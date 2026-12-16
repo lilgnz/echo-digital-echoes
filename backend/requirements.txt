@@ -1,0 +1,12 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+websockets==13.1
+numpy==2.1.0
+scikit-learn==1.5.2
+# --- Real-model path (GPU host only, install separately) ---
+# torch==2.4.1 --index-url https://download.pytorch.org/whl/cu121
+# transformers==4.44.2
+# accelerate==0.34.2
+# bitsandbytes==0.43.3
+# flash-attn==2.6.3
+# vllm==0.6.1
